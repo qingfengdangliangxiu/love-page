@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="theme-color" content="#f5a7bd" />
+    <meta name="description" content="一份只想天天黏着你的情侣小互动" />
+    <title>情侣小恶作剧</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app" aria-live="polite">
+      <section class="screen screen-active" id="questionScreen">
+        <div class="bg-heart heart-a">♡</div>
+        <div class="bg-heart heart-b">♥</div>
+        <div class="bg-heart heart-c">♡</div>
+
+        <div class="content question-content">
+          <div class="sticker" aria-hidden="true">
+            <span class="face">ʕっ•ᴥ•ʔっ</span>
+            <span class="spark spark-left">✦</span>
+            <span class="spark spark-right">✧</span>
+          </div>
+
+          <h1>你想要我天天烦你不？</h1>
+          <p class="hint">认真选哦，我会当真的。</p>
+
+          <div class="button-zone" id="buttonZone">
+            <button class="choice evade" id="evadeBtn" type="button">不想要</button>
+            <button class="choice accept" id="acceptBtn" type="button">想要</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen" id="resultScreen" aria-hidden="true">
+        <div class="confetti confetti-one"></div>
+        <div class="confetti confetti-two"></div>
+        <div class="confetti confetti-three"></div>
+
+        <div class="content result-content">
+          <figure class="meme-card">
+            <img
+              class="meme-image"
+              src="./assets/cute-bear.png"
+              alt="抱着爱心偷笑的可爱小熊"
+              decoding="async"
+            />
+            <div class="meme-caption">嘿嘿，被我抓到啦</div>
+          </figure>
+
+          <h2>我就知道你想要我烦你</h2>
+          <p class="tease">今日份烦你资格已续费成功。接下来请继续接收我的贴贴、碎碎念和突袭关心。</p>
+
+          <button class="close-btn" id="closeBtn" type="button">关闭</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
